@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">魔方公式动画器</string>
+    <string name="hint_formula">输入公式 (例: R U R\' U\' R\' F R2 U\' R\' U\' R U R\' F\')</string>
+    <string name="btn_play">播放</string>
+    <string name="btn_reset">复位</string>
+    <string name="btn_export">导出 MP4</string>
+    <string name="tps_label">转动速度 (TPS)</string>
+    <string name="status_ready">就绪</string>
+    <string name="status_animating">动画播放中…</string>
+    <string name="status_recording">录制屏幕中…</string>
+    <string name="status_exporting">正在保存视频…</string>
+    <string name="status_done">完成</string>
+    <string name="video_saved">MP4 已保存: %1$s</string>
+    <string name="video_save_failed">视频保存失败</string>
+    <string name="err_empty_formula">请先输入公式</string>
+    <string name="err_record_permission">未授予屏幕录制权限</string>
+    <string name="err_record_failed">录制失败: %1$s</string>
+    <string name="duration_label">预计时长: %.1f 秒</string>
+    <string name="record_channel_name">屏幕录制</string>
+    <string name="record_notification_title">正在录制魔方动画</string>
+    <string name="record_notification_text">请勿关闭应用，录制完成后将自动保存</string>
+    <string name="switch_green_screen">绿幕背景</string>
+    <string name="export_resolution_1080p">横屏 1920×1080</string>
+
+    <!-- Smart cube strings -->
+    <string name="btn_connect_cube">连接智能魔方</string>
+    <string name="btn_record_scramble">记录打乱</string>
+    <string name="btn_stop_recording">停止记录</string>
+    <string name="btn_disconnect_cube">断开魔方</string>
+    <string name="btn_reset_cube">魔方还原</string>
+    <string name="smart_cube_scanning">正在扫描智能魔方…</string>
+    <string name="smart_cube_scan_title">选择你的智能魔方</string>
+    <string name="smart_cube_connected">已连接: %1$s</string>
+    <string name="smart_cube_disconnected">智能魔方已断开</string>
+    <string name="smart_cube_recording">正在记录转动…</string>
+    <string name="smart_cube_record_done">已记录 %1$d 步</string>
+    <string name="smart_cube_move">转动: %1$s</string>
+    <string name="smart_cube_battery">电量: %1$d%%</string>
+    <string name="smart_cube_no_devices">未找到智能魔方，请确保魔方已开机并在附近</string>
+    <string name="smart_cube_scan_cancel">取消</string>
+    <string name="smart_cube_permission_required">需要蓝牙权限才能连接智能魔方</string>
+    <string name="smart_cube_bt_disabled">请先开启蓝牙</string>
+    <string name="smart_cube_support_hint">支持 GAN / Giiker / 小米 / MoYu / QiYi 智能魔方</string>
+    <string name="smart_cube_apply_formula">将记录的公式填入并播放</string>
+</resources>

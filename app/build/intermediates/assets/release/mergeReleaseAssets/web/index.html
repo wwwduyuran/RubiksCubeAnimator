@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { width: 100%; height: 100%; overflow: hidden; background: #1a1a2e; }
+        #container { width: 100vw; height: 100vh; }
+        #moveDisplay {
+            position: absolute;
+            top: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #4A9EFF;
+            font-size: 20px;
+            font-family: monospace;
+            font-weight: bold;
+            text-shadow: 0 0 8px rgba(0,0,0,0.8);
+            pointer-events: none;
+            z-index: 10;
+            min-height: 24px;
+        }
+        #progressBar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 3px;
+            background: #4A9EFF;
+            width: 0%;
+            transition: width 0.1s linear;
+            z-index: 10;
+        }
+        canvas { display: block; touch-action: none; }
+    </style>
+    <title>Rubik's Cube</title>
+</head>
+<body>
+    <div id="container"></div>
+    <div id="moveDisplay"></div>
+    <div id="progressBar"></div>
+    <script src="three.min.js"></script>
+    <script src="cube.js"></script>
+</body>
+</html>

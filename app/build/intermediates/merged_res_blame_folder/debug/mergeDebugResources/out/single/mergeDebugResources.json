@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.rubiksanimator.app-debug-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.rubiksanimator.app-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.rubiksanimator.app-debug-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.rubiksanimator.app-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.rubiksanimator.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.rubiksanimator.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.rubiksanimator.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.rubiksanimator.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.rubiksanimator.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.rubiksanimator.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.rubiksanimator.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.rubiksanimator.app-main-33:/layout/activity_main.xml"
+    }
+]
